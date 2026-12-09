@@ -50,6 +50,19 @@ def asset_v(path):
     """Huella corta del archivo: cambia cuando cambia el contenido, así el navegador baja la versión nueva."""
     return hashlib.sha1((pathlib.Path(__file__).resolve().parent.parent / path).read_bytes()).hexdigest()[:10]
 
+import re
+IMG_RE = re.compile(r'((?:\.\./)?)(img/|assets/img/)([\w./-]+\.(?:webp|png|jpe?g|svg))(?:\?v=\w+)?')
+
+def version_imgs(text, css=False):
+    """Agrega ?v=<huella> a cada imagen, para que un logo o foto nueva se vea sin borrar caché."""
+    def rep(m):
+        rel = ("assets/img/" + m.group(3)) if css else (m.group(2) + m.group(3))
+        return f"{m.group(1)}{m.group(2)}{m.group(3)}?v={asset_v(rel)}"
+    return IMG_RE.sub(rep, text)
+
+_css = pathlib.Path(__file__).resolve().parent.parent / "assets/css/styles.css"
+_css.write_text(version_imgs(_css.read_text(encoding="utf-8"), css=True), encoding="utf-8")
+
 def head(title, desc, page):
     return f'''<!doctype html>
 <html lang="es-MX" class="no-js">
@@ -774,5 +787,5 @@ pages = {"index.html": index, "nosotros.html": nosotros, "servicios.html": servi
          "capacitacion.html": capacitacion, "tecnologia.html": tecnologia,
          "equipamiento.html": equipamiento, "contacto.html": contacto}
 for name, html in pages.items():
-    (OUT / name).write_text(html, encoding="utf-8")
+    (OUT / name).write_text(version_imgs(html), encoding="utf-8")
     print("ok", name, len(html))

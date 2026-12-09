@@ -478,7 +478,7 @@ p { margin: 0 0 1em; color: rgba(240, 245, 239, 0.74); }
 }
 .cta-band::before {
   content: ""; position: absolute; right: -10%; top: 50%; width: 60vw; height: 60vw; max-width: 720px; max-height: 720px;
-  transform: translateY(-50%); background: url("../img/logo-noos.webp") center/contain no-repeat;
+  transform: translateY(-50%); background: url("../img/logo-noos.webp?v=eb5d179dcf") center/contain no-repeat;
   opacity: 0.06; z-index: -1;
 }
 .cta-band .wrap { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
