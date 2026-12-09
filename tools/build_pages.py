@@ -63,6 +63,8 @@ def version_imgs(text, css=False):
 _css = pathlib.Path(__file__).resolve().parent.parent / "assets/css/styles.css"
 _css.write_text(version_imgs(_css.read_text(encoding="utf-8"), css=True), encoding="utf-8")
 
+SITE = "https://coorporativonoos.vercel.app"
+
 def head(title, desc, page):
     return f'''<!doctype html>
 <html lang="es-MX" class="no-js">
@@ -75,7 +77,16 @@ def head(title, desc, page):
 <meta property="og:type" content="website">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
-<meta property="og:image" content="assets/img/logo-noos.png">
+<meta property="og:site_name" content="Coorporativo Noos">
+<meta property="og:url" content="{SITE}/{"" if page == "index.html" else page.replace(".html", "")}">
+<meta property="og:image" content="{SITE}/assets/img/og-noos.jpg">
+<meta property="og:image:secure_url" content="{SITE}/assets/img/og-noos.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Coorporativo Noos Gestión de Riesgos">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{SITE}/assets/img/og-noos.jpg">
 <meta property="og:locale" content="es_MX">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="assets/img/icon-192.png">
