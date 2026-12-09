@@ -95,7 +95,7 @@ def header(page):
     return f'''<header class="site-header{solid}">
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="Coorporativo Noos, inicio">
-      <img src="assets/img/logo-noos.webp" alt="" width="44" height="60">
+      <img src="assets/img/logo-noos.webp" alt="" width="54" height="53">
       <span class="brand-text"><strong>Coorporativo Noos</strong><span>Gestión de Riesgos</span></span>
     </a>
     <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><span></span></button>
@@ -128,7 +128,7 @@ FOOTER = f'''</main>
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <img src="assets/img/logo-noos.webp" alt="Coorporativo Noos Gestión de Riesgos" width="88" height="120" loading="lazy">
+        <img src="assets/img/logo-noos.webp" alt="Coorporativo Noos Gestión de Riesgos" width="130" height="127" loading="lazy">
         <p>Seguridad privada, protección personal, capacitación y logística con altos estándares de calidad y atención personalizada.</p>
         <div class="socials">
           <a href="{IG}" target="_blank" rel="noopener" aria-label="Instagram">{I["ig"]}</a>
@@ -263,7 +263,7 @@ index = head("Coorporativo Noos | Gestión de Riesgos y Seguridad Privada en CDM
     </div>
     <div class="hero-badge">
       <span class="scan-ring"></span><span class="scan-ring r2"></span>
-      <img src="assets/img/logo-noos.webp" alt="Escudo Coorporativo Noos Gestión de Riesgos" width="501" height="687">
+      <img src="assets/img/logo-noos.webp" alt="Escudo Coorporativo Noos Gestión de Riesgos" width="1153" height="1130">
     </div>
   </div>
 </section>
