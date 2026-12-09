@@ -263,7 +263,7 @@ index = head("Coorporativo Noos | Gestión de Riesgos y Seguridad Privada en CDM
     </div>
     <div class="hero-badge">
       <span class="scan-ring"></span><span class="scan-ring r2"></span>
-      <img src="assets/img/logo-noos.webp" alt="Escudo Coorporativo Noos Gestión de Riesgos" width="952" height="1314">
+      <img src="assets/img/logo-noos.webp" alt="Escudo Coorporativo Noos Gestión de Riesgos" width="501" height="687">
     </div>
   </div>
 </section>
