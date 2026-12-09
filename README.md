@@ -1,6 +1,6 @@
-# Grupo Noos — Sitio web
+# Coorporativo Noos — Sitio web
 
-Sitio multipágina estático (HTML, CSS y JS, sin frameworks) para **Grupo Noos Seguridad Privada**.
+Sitio multipágina estático (HTML, CSS y JS, sin frameworks) para **Coorporativo Noos Gestión de Riesgos** (razón social autorizada por la Secretaría de Economía, CUD A202611300904578183; antes Grupo Noos).
 Se puede subir tal cual a GitHub Pages, Netlify, Vercel o cualquier hosting.
 
 ## Páginas
@@ -40,6 +40,9 @@ Para verlo localmente: `python3 -m http.server` y abre http://localhost:8000
   exista y que esos buzones reciban correo.
 - **Redes sociales**: los enlaces apuntan a `instagram.com/gruponoos` y `facebook.com/gruponoos`.
   Confirmar los usuarios reales.
+- **Dominio y correos**: si el nuevo nombre trae dominio nuevo, actualizar `EMAIL`, `EMAIL2`, `IG` y `FB`
+  en `tools/build_pages.py`.
+- **Fotos de uniformes**: las fotos y renders todavía muestran el parche anterior "GRUPO NOOS".
 - **WhatsApp**: se usa el 55 2378 1229. Confirmar que sea el número comercial.
-- **Permiso SSC 0911-20**: confirmar que el cambio de razón social a Grupo Noos ya esté registrado ante
+- **Permiso SSC 0911-20**: confirmar que el cambio de razón social a Coorporativo Noos Gestión de Riesgos ya esté registrado ante
   la SSC antes de publicarlo.

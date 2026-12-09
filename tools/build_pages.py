@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Genera las páginas HTML estáticas de Grupo Noos con header/footer compartidos."""
+"""Genera las páginas HTML estáticas de Coorporativo Noos con header/footer compartidos."""
 import sys, pathlib
 
 OUT = pathlib.Path(sys.argv[1])
@@ -62,7 +62,7 @@ def head(title, desc, page):
 <meta property="og:type" content="website">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
-<meta property="og:image" content="assets/img/logo-grupo-noos.png">
+<meta property="og:image" content="assets/img/logo-noos.png">
 <meta property="og:locale" content="es_MX">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="assets/img/icon-192.png">
@@ -81,9 +81,9 @@ def header(page):
     solid = "" if page == "index.html" else ""
     return f'''<header class="site-header{solid}">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Grupo Noos, inicio">
-      <img src="assets/img/logo-grupo-noos.webp" alt="" width="44" height="60">
-      <span class="brand-text"><strong>Grupo Noos</strong><span>Seguridad Privada</span></span>
+    <a class="brand" href="index.html" aria-label="Coorporativo Noos, inicio">
+      <img src="assets/img/logo-noos.webp" alt="" width="44" height="60">
+      <span class="brand-text"><strong>Coorporativo Noos</strong><span>Gestión de Riesgos</span></span>
     </a>
     <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><span></span></button>
     <nav class="nav" id="nav" aria-label="Principal">
@@ -115,7 +115,7 @@ FOOTER = f'''</main>
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <img src="assets/img/logo-grupo-noos.webp" alt="Grupo Noos Seguridad Privada" width="88" height="120" loading="lazy">
+        <img src="assets/img/logo-noos.webp" alt="Coorporativo Noos Gestión de Riesgos" width="88" height="120" loading="lazy">
         <p>Seguridad privada, protección personal, capacitación y logística con altos estándares de calidad y atención personalizada.</p>
         <div class="socials">
           <a href="{IG}" target="_blank" rel="noopener" aria-label="Instagram">{I["ig"]}</a>
@@ -154,7 +154,7 @@ FOOTER = f'''</main>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span id="year">2026</span> Grupo Noos Seguridad Privada. Todos los derechos reservados.</span>
+      <span>© <span id="year">2026</span> Coorporativo Noos Gestión de Riesgos. Todos los derechos reservados.</span>
       <span>Permiso SSC CDMX No. 0911-20 · Exp. 5248-20</span>
     </div>
   </div>
@@ -230,8 +230,8 @@ def process():
     return f'    <div class="process">\n{s}\n    </div>'
 
 # ---------------------------------------------------------------- INICIO
-index = head("Grupo Noos | Seguridad Privada Inteligente en CDMX",
-  "Grupo Noos: servicio inteligente de seguridad privada. Elementos capacitados, tecnología y análisis de riesgos para prevenir incidentes. Intramuros, escoltas y consultoría en CDMX.", "index.html") + header("index.html") + f'''
+index = head("Coorporativo Noos | Gestión de Riesgos y Seguridad Privada en CDMX",
+  "Coorporativo Noos: servicio inteligente de seguridad privada. Elementos capacitados, tecnología y análisis de riesgos para prevenir incidentes. Intramuros, escoltas y consultoría en CDMX.", "index.html") + header("index.html") + f'''
 <section class="hero">
   <div class="hero-bg"><img src="assets/img/equipo-noos.webp" alt="" fetchpriority="high"></div>
   <div class="grid-overlay"></div>
@@ -250,12 +250,12 @@ index = head("Grupo Noos | Seguridad Privada Inteligente en CDMX",
     </div>
     <div class="hero-badge">
       <span class="scan-ring"></span><span class="scan-ring r2"></span>
-      <img src="assets/img/logo-grupo-noos.webp" alt="Escudo Grupo Noos Seguridad Privada" width="501" height="687">
+      <img src="assets/img/logo-noos.webp" alt="Escudo Coorporativo Noos Gestión de Riesgos" width="952" height="1314">
     </div>
   </div>
 </section>
 
-<section class="stats" aria-label="Grupo Noos en cifras">
+<section class="stats" aria-label="Coorporativo Noos en cifras">
   <div class="stat reveal"><strong><em>SSC</em></strong><span>Permiso oficial vigente para prestar servicios de seguridad privada en CDMX</span></div>
   <div class="stat reveal" data-delay="1"><strong><span data-count="100">100</span><em>%</em></strong><span>De satisfacción de nuestros clientes</span></div>
   <div class="stat reveal" data-delay="2"><strong><span data-count="2">2</span></strong><span>Modalidades autorizadas por la SSC: protección personal y vigilancia de bienes</span></div>
@@ -337,11 +337,11 @@ index = head("Grupo Noos | Seguridad Privada Inteligente en CDMX",
 <section class="section">
   <div class="wrap split">
     <div class="split-media frame reveal">
-      <img src="assets/img/escolta-vehiculo.webp" alt="Escolta de Grupo Noos junto a vehículo escolta" loading="lazy" width="1280" height="853">
+      <img src="assets/img/escolta-vehiculo.webp" alt="Escolta de Coorporativo Noos junto a vehículo escolta" loading="lazy" width="1280" height="853">
       <span class="media-tag">Protección ejecutiva</span>
     </div>
     <div class="reveal" data-delay="1">
-      <span class="eyebrow">¿Por qué Grupo Noos?</span>
+      <span class="eyebrow">¿Por qué Noos?</span>
       <h2>Gente <span class="hl">preparada</span>, con herramientas tecnológicas</h2>
       <p class="lead">Nuestro valor no está en la fuerza, sino en el criterio. Seleccionamos y capacitamos elementos capaces de observar, analizar y usar la tecnología para disminuir el riesgo de su organización.</p>
       <ul class="checklist">
@@ -392,14 +392,14 @@ index = head("Grupo Noos | Seguridad Privada Inteligente en CDMX",
 <section class="section section-alt">
   <div class="wrap quote reveal">
     <blockquote>La mejor amenaza es la que nunca llega a ocurrir.</blockquote>
-    <cite>Grupo Noos · Seguridad inteligente</cite>
+    <cite>Coorporativo Noos · Gestión de riesgos</cite>
   </div>
 </section>
 ''' + FOOTER
 
 # ---------------------------------------------------------------- NOSOTROS
-nosotros = head("Nosotros | Grupo Noos Seguridad Privada",
-  "Conozca a Grupo Noos: servicio inteligente de seguridad privada con permiso oficial, equipo interdisciplinario, tecnología y socios estratégicos en capacitación.", "nosotros.html") + header("nosotros.html") + page_hero(
+nosotros = head("Nosotros | Coorporativo Noos Gestión de Riesgos",
+  "Conozca a Coorporativo Noos: servicio inteligente de seguridad privada con permiso oficial, equipo interdisciplinario, tecnología y socios estratégicos en capacitación.", "nosotros.html") + header("nosotros.html") + page_hero(
   "Nosotros", "Quiénes somos", 'Un servicio <span class="hl">inteligente</span> de seguridad',
   "Integramos personas preparadas, tecnología y análisis de riesgos para proteger a su organización con criterio, no solo con presencia.",
   "equipo-noos.webp") + f'''
@@ -412,7 +412,7 @@ nosotros = head("Nosotros | Grupo Noos Seguridad Privada",
       <p>Contamos con un equipo interdisciplinario, altamente capacitado en todos los temas de la seguridad y con amplia experiencia en el sector público y privado. Eso nos permite pensar cada solución desde una óptica estratégica y especializada, que abarca el análisis, la implementación, la evaluación y la actualización de la estrategia que su organización necesita.</p>
     </div>
     <div class="split-media reveal" data-delay="1">
-      <img class="frame" src="assets/img/guardias-estacionamiento.webp" alt="Elementos de Grupo Noos con uniforme oficial en estacionamiento" loading="lazy" width="1280" height="853">
+      <img class="frame" src="assets/img/guardias-estacionamiento.webp" alt="Elementos de Coorporativo Noos con uniforme oficial en estacionamiento" loading="lazy" width="1280" height="853">
     </div>
   </div>
 </section>
@@ -433,7 +433,7 @@ nosotros = head("Nosotros | Grupo Noos Seguridad Privada",
 <section class="section" id="permiso">
   <div class="wrap">
     <div class="credential reveal">
-      <img src="assets/img/logo-grupo-noos.webp" alt="" loading="lazy">
+      <img src="assets/img/logo-noos.webp" alt="" loading="lazy">
       <div>
         <span class="eyebrow">Permiso oficial</span>
         <h2 style="font-size:clamp(1.6rem,3.4vw,2.4rem)">Autorizados por la Secretaría de Seguridad Ciudadana de la CDMX</h2>
@@ -465,7 +465,7 @@ nosotros = head("Nosotros | Grupo Noos Seguridad Privada",
 <section class="section">
   <div class="wrap split reverse">
     <div class="split-media reveal">
-      <img class="frame" src="assets/img/eventos.webp" alt="Evento organizado por el equipo de Grupo Noos" loading="lazy" style="aspect-ratio:4/3;object-fit:cover">
+      <img class="frame" src="assets/img/eventos.webp" alt="Evento organizado por el equipo de Coorporativo Noos" loading="lazy" style="aspect-ratio:4/3;object-fit:cover">
     </div>
     <div class="reveal" data-delay="1">
       <span class="eyebrow">Nuestros logros</span>
@@ -489,7 +489,7 @@ nosotros = head("Nosotros | Grupo Noos Seguridad Privada",
     <div class="client-cards">
 {client_cards()}
       <a class="client-card client-cta reveal" data-delay="3" href="contacto.html">
-        <div class="logo-tile"><img class="mono" src="assets/img/logo-grupo-noos.webp" alt="" loading="lazy"><img class="color" src="assets/img/logo-grupo-noos.webp" alt="" loading="lazy"></div>
+        <div class="logo-tile"><img class="mono" src="assets/img/logo-noos.webp" alt="" loading="lazy"><img class="color" src="assets/img/logo-noos.webp" alt="" loading="lazy"></div>
         <span class="sector">Próximo cliente</span><strong>Su empresa aquí</strong><small>Solicite una propuesta de seguridad a la medida. <span class="link-arrow">Cotizar {I["arrow"]}</span></small>
       </a>
     </div>
@@ -516,9 +516,9 @@ def sblock(id_, n, title, lead, bullets, tags, media, reverse=False):
 
 def img(src, alt):
     return f'<img class="frame" src="assets/img/{src}" alt="{alt}" loading="lazy">'
-PH = '<div class="ph frame"><img src="assets/img/logo-grupo-noos.webp" alt="" loading="lazy"></div>'
+PH = '<div class="ph frame"><img src="assets/img/logo-noos.webp" alt="" loading="lazy"></div>'
 
-servicios = head("Servicios | Grupo Noos Seguridad Privada",
+servicios = head("Servicios | Coorporativo Noos Gestión de Riesgos",
   "Servicios de seguridad inteligente en CDMX: intramuros, escoltas con licencia de portación, consultoría y análisis de riesgos, protección civil y logística de eventos.", "servicios.html") + header("servicios.html") + page_hero(
   "Servicios", "Lo que hacemos", 'Seguridad <span class="hl">inteligente</span> a la medida',
   "Desde el resguardo de un edificio hasta la protección personal de ejecutivos: diseñamos, planeamos e implementamos la estrategia que su organización necesita.",
@@ -527,26 +527,26 @@ servicios = head("Servicios | Grupo Noos Seguridad Privada",
   <div class="wrap">
 {sblock("intramuros",1,"Seguridad intramuros","Resguardo profesional de edificios, corporativos, plazas e instalaciones de gobierno, con y sin arma.",
  ["Guardias intramuros para oficinas, edificios e instalaciones de gobierno.","Control de accesos, rondines y bitácoras.","Servicio con y sin arma, según el nivel de riesgo.","Supervisión en sitio y reportes periódicos."],
- ["Vigilancia","Protección de bienes","Control de accesos"], img("guardias-estacionamiento.webp","Guardias de Grupo Noos en resguardo de estacionamiento"))}
+ ["Vigilancia","Protección de bienes","Control de accesos"], img("guardias-estacionamiento.webp","Guardias de Coorporativo Noos en resguardo de estacionamiento"))}
 {sblock("escoltas",2,"Escoltas y protección personal","Escoltas profesionales con licencia de portación incluida, para ejecutivos, funcionarios y sus familias.",
  ["Escoltas con licencia de portación de arma incluida.","Vehículo escolta y traslados seguros.","Análisis de rutas y protocolos de protección.","Personal capacitado en prevención, manejo de crisis, defensa personal y tiro."],
- ["Protección ejecutiva","Vehículo escolta","Traslados"], img("escolta-vehiculo.webp","Escolta de Grupo Noos con vehículo escolta"), True)}
+ ["Protección ejecutiva","Vehículo escolta","Traslados"], img("escolta-vehiculo.webp","Escolta de Coorporativo Noos con vehículo escolta"), True)}
 {sblock("consultoria",3,"Consultoría y estudios de seguridad","Estrategias de seguridad con enfoque organizacional, pensadas desde una óptica estratégica y especializada.",
  ["Análisis y diagnóstico de riesgos.","Diseño de protocolos y planes de seguridad.","Implementación, evaluación y actualización de la estrategia.","Seguimiento y mejora continua."],
- ["Análisis de riesgos","Protocolos","Mejora continua"], img("atencion-cliente.webp","Elemento de Grupo Noos entregando reporte a un cliente"))}
+ ["Análisis de riesgos","Protocolos","Mejora continua"], img("atencion-cliente.webp","Elemento de Coorporativo Noos entregando reporte a un cliente"))}
 {sblock("proteccion-civil",4,"Protección civil","Consultoría y capacitación en protección civil para que su organización esté preparada ante cualquier emergencia.",
  ["Asesoría en programas internos de protección civil.","Capacitación de brigadas.","Simulacros y planes de respuesta a emergencias."],
- ["Brigadas","Simulacros","Prevención"], img("capacitacion-aula.webp","Sesión de capacitación con elementos de Grupo Noos"), True)}
+ ["Brigadas","Simulacros","Prevención"], img("capacitacion-aula.webp","Sesión de capacitación con elementos de Coorporativo Noos"), True)}
 {sblock("eventos",5,"Producciones integrales y logística de eventos","Diseñamos, planeamos e implementamos grandes eventos para su organización. Nuestro personal suma juventud y experiencia en la organización de eventos a gran escala.",
  ["Diseño, planificación y ejecución logística de grandes eventos.","Seguridad para eventos, convenciones y conferencias.","Liderados por un organizador de eventos premiado a nivel nacional."],
- ["Logística","Convenciones","Eventos a gran escala"], img("eventos.webp","Conferencia nacional organizada por el equipo de Grupo Noos"))}
+ ["Logística","Convenciones","Eventos a gran escala"], img("eventos.webp","Conferencia nacional organizada por el equipo de Coorporativo Noos"))}
   </div>
 </section>
 ''' + FOOTER
 
 # ---------------------------------------------------------------- CAPACITACIÓN
-capacitacion = head("Centro de Capacitación | Grupo Noos",
-  "Centro de capacitación de Grupo Noos: prevención, protocolos, uso de tecnología, defensa personal (Krav Magá) y tiro para elementos de seguridad y escoltas.", "capacitacion.html") + header("capacitacion.html") + page_hero(
+capacitacion = head("Centro de Capacitación | Coorporativo Noos",
+  "Centro de capacitación de Coorporativo Noos: prevención, protocolos, uso de tecnología, defensa personal (Krav Magá) y tiro para elementos de seguridad y escoltas.", "capacitacion.html") + header("capacitacion.html") + page_hero(
   "Capacitación", "Centro de capacitación", 'Elementos <span class="hl">preparados</span> para prevenir',
   "Formamos elementos que piensan antes de actuar: prevención, protocolos, uso de tecnología, defensa personal y tiro.",
   "krav-panoramica.webp") + f'''
@@ -583,8 +583,8 @@ capacitacion = head("Centro de Capacitación | Grupo Noos",
       <figure class="g-tall reveal" data-delay="2"><img src="assets/img/tiro-escopeta.webp" alt="Práctica de tiro con escopeta en campo" loading="lazy"><figcaption>Tiro con arma larga</figcaption></figure>
       <figure class="reveal"><img src="assets/img/tiro-blanco.webp" alt="Blanco de tiro con impactos agrupados" loading="lazy"><figcaption>Precisión</figcaption></figure>
       <figure class="reveal" data-delay="1"><img src="assets/img/tiro-practica.webp" alt="Ejercicio táctico de control en equipo" loading="lazy"><figcaption>Ejercicio táctico</figcaption></figure>
-      <figure class="g-wide reveal"><img src="assets/img/capacitacion-aula.webp" alt="Elementos de Grupo Noos en sesión de capacitación en aula" loading="lazy"><figcaption>Formación en aula</figcaption></figure>
-      <figure class="g-wide reveal" data-delay="1"><img src="assets/img/equipo-noos.webp" alt="Elementos de Grupo Noos formados con uniforme oficial" loading="lazy"><figcaption>Elementos Grupo Noos</figcaption></figure>
+      <figure class="g-wide reveal"><img src="assets/img/capacitacion-aula.webp" alt="Elementos de Coorporativo Noos en sesión de capacitación en aula" loading="lazy"><figcaption>Formación en aula</figcaption></figure>
+      <figure class="g-wide reveal" data-delay="1"><img src="assets/img/equipo-noos.webp" alt="Elementos de Coorporativo Noos formados con uniforme oficial" loading="lazy"><figcaption>Elementos Coorporativo Noos</figcaption></figure>
     </div>
   </div>
 </section>
@@ -637,7 +637,7 @@ def techrow(img_, alt, eyebrow, title, items, reverse=False):
       </div>
     </div>'''
 
-tecnologia = head("Tecnología | Grupo Noos Seguridad Privada",
+tecnologia = head("Tecnología | Coorporativo Noos Gestión de Riesgos",
   "Videovigilancia inteligente, arcos LPR, centros de control C4i y C5i, ciberseguridad, seguridad penitenciaria y patrullas inteligentes.", "tecnologia.html") + header("tecnologia.html") + page_hero(
   "Tecnología", "Tecnología", 'Tecnología que <span class="hl">multiplica</span> la vigilancia',
   "Integramos tecnología de punta a nuestras estrategias de seguridad: videovigilancia inteligente, centros de control y patrullas conectadas.",
@@ -658,8 +658,8 @@ tecnologia = head("Tecnología | Grupo Noos Seguridad Privada",
 def gear(src, title, text):
     return f'''      <div class="gear reveal"><div class="gear-img"><img src="assets/img/{src}" alt="{title}" loading="lazy"></div><h3>{title}</h3><p>{text}</p></div>'''
 
-equipamiento = head("Equipamiento y Unidades | Grupo Noos",
-  "Uniformes tácticos, equipamiento 5.11, chalecos antibalas nivel III y IIIA, casco balístico y unidades de Grupo Noos.", "equipamiento.html") + header("equipamiento.html") + page_hero(
+equipamiento = head("Equipamiento y Unidades | Coorporativo Noos",
+  "Uniformes tácticos, equipamiento 5.11, chalecos antibalas nivel III y IIIA, casco balístico y unidades de Coorporativo Noos.", "equipamiento.html") + header("equipamiento.html") + page_hero(
   "Equipamiento", "Equipamiento", 'Equipo <span class="hl">profesional</span> en cada servicio',
   "Uniforme profesional, equipo de protección y unidades propias: herramientas para que nuestros elementos trabajen de forma segura y eficiente.",
   "guardias-estacionamiento.webp") + f'''
@@ -667,13 +667,13 @@ equipamiento = head("Equipamiento y Unidades | Grupo Noos",
 <section class="section">
   <div class="wrap">
     <div class="section-head">
-      <div class="reveal"><span class="eyebrow">Uniforme oficial</span><h2>Identidad <span class="hl">Grupo Noos</span></h2></div>
-      <p class="reveal" data-delay="1">Chamarra táctica negra con escudos Grupo Noos, pantalón cargo verde olivo, fornitura completa, gorra y botas tácticas. También contamos con uniforme azul marino para servicios intramuros.</p>
+      <div class="reveal"><span class="eyebrow">Uniforme oficial</span><h2>Identidad <span class="hl">Noos</span></h2></div>
+      <p class="reveal" data-delay="1">Chamarra táctica negra con escudos Coorporativo Noos, pantalón cargo verde olivo, fornitura completa, gorra y botas tácticas. También contamos con uniforme azul marino para servicios intramuros.</p>
     </div>
     <div class="uniform">
-      <figure class="reveal"><img src="assets/img/uniforme-frente.webp" alt="Uniforme Grupo Noos, vista frontal" loading="lazy"><figcaption>Frente</figcaption></figure>
-      <figure class="reveal" data-delay="1"><img src="assets/img/uniforme-espalda.webp" alt="Uniforme Grupo Noos, vista posterior con leyenda Seguridad Privada" loading="lazy"><figcaption>Espalda</figcaption></figure>
-      <figure class="u-wide reveal" data-delay="2"><img src="assets/img/uniforme-perfil.webp" alt="Uniforme Grupo Noos, vistas laterales" loading="lazy"><figcaption>Perfiles</figcaption></figure>
+      <figure class="reveal"><img src="assets/img/uniforme-frente.webp" alt="Uniforme Coorporativo Noos, vista frontal" loading="lazy"><figcaption>Frente</figcaption></figure>
+      <figure class="reveal" data-delay="1"><img src="assets/img/uniforme-espalda.webp" alt="Uniforme Coorporativo Noos, vista posterior con leyenda Seguridad Privada" loading="lazy"><figcaption>Espalda</figcaption></figure>
+      <figure class="u-wide reveal" data-delay="2"><img src="assets/img/uniforme-perfil.webp" alt="Uniforme Coorporativo Noos, vistas laterales" loading="lazy"><figcaption>Perfiles</figcaption></figure>
     </div>
   </div>
 </section>
@@ -699,7 +699,7 @@ equipamiento = head("Equipamiento y Unidades | Grupo Noos",
 <section class="section section-alt">
   <div class="wrap split">
     <div class="split-media frame reveal">
-      <img src="assets/img/escolta-vehiculo.webp" alt="Vehículo escolta de Grupo Noos" loading="lazy">
+      <img src="assets/img/escolta-vehiculo.webp" alt="Vehículo escolta de Coorporativo Noos" loading="lazy">
       <span class="media-tag">Vehículo escolta</span>
     </div>
     <div class="reveal" data-delay="1">
@@ -718,7 +718,7 @@ equipamiento = head("Equipamiento y Unidades | Grupo Noos",
 ''' + FOOTER
 
 # ---------------------------------------------------------------- CONTACTO
-contacto = head("Contacto | Grupo Noos Seguridad Privada",
+contacto = head("Contacto | Coorporativo Noos Gestión de Riesgos",
   "Solicite una cotización de seguridad privada, escoltas o capacitación. Oficinas en Jardines del Pedregal, CDMX.", "contacto.html") + header("contacto.html") + page_hero(
   "Contacto", "Contacto", 'Solicite su <span class="hl">cotización</span>',
   "Cuéntenos qué necesita proteger. Le respondemos a la brevedad con una propuesta a la medida.",
@@ -735,7 +735,7 @@ contacto = head("Contacto | Grupo Noos Seguridad Privada",
         <li><span class="ic">{I["pin"]}</span><div><small>Oficina corporativa</small><address>{ADDR1}</address></div></li>
         <li><span class="ic">{I["pin"]}</span><div><small>Oficina Benito Juárez</small><address>{ADDR2}</address></div></li>
       </ul>
-      <iframe class="map" title="Ubicación de Grupo Noos" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      <iframe class="map" title="Ubicación de Coorporativo Noos" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
         src="https://www.google.com/maps?q=Blvd.+Adolfo+Ruiz+Cortines+3720,+Jardines+del+Pedregal,+01900+CDMX&output=embed"></iframe>
     </div>
     <form class="form reveal" id="contact-form" data-delay="1" novalidate>

@@ -1,4 +1,4 @@
-/* GRUPO NOOS — interacciones del sitio */
+/* COORPORATIVO NOOS — interacciones del sitio */
 (function () {
   "use strict";
 
@@ -83,7 +83,7 @@
       if (!form.reportValidity()) return;
       var d = new FormData(form);
       var lines = [
-        "Hola, Grupo Noos. Me gustaría solicitar una cotización.",
+        "Hola, Coorporativo Noos. Me gustaría solicitar una cotización.",
         "",
         "*Nombre:* " + d.get("nombre"),
         d.get("empresa") ? "*Empresa:* " + d.get("empresa") : null,
